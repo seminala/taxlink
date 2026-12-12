@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TaxLink · Asisten Pelaporan SPT Tahunan</title>
+  <link rel="icon" type="image/svg+xml" href="/static/img/logo-mark.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="/static/css/style.css" rel="stylesheet">
+</head>
+<body>
+<div class="tl-app" id="app">
+
+  <!-- ============ SIDEBAR ============ -->
+  <aside class="tl-sidebar" id="sidebar" aria-label="Navigasi">
+    <div class="tl-sidebar-top">
+      <a class="tl-brand" href="/" aria-label="TaxLink beranda">
+        <img src="/static/img/logo-mark.svg" alt="" width="32" height="32">
+        <span class="tl-wordmark">Tax<span>Link</span></span>
+      </a>
+      <button class="tl-icon-btn d-lg-none" id="btnCloseSidebar" aria-label="Tutup menu"><i class="bi bi-x-lg"></i></button>
+    </div>
+
+    <nav class="tl-nav">
+      <button class="tl-nav-item tl-nav-primary" id="btnNewChat">
+        <i class="bi bi-plus-lg"></i><span>Percakapan baru</span>
+      </button>
+      <button class="tl-nav-item" id="btnSearch">
+        <i class="bi bi-search"></i><span>Cari riwayat</span>
+      </button>
+      <div class="tl-search-wrap d-none" id="searchWrap">
+        <input type="search" class="tl-input" id="searchInput" placeholder="Cari judul percakapan…" autocomplete="off">
+      </div>
+      <button class="tl-nav-item" id="btnKamus" aria-expanded="false" aria-controls="kamusPanel">
+        <i class="bi bi-book"></i><span>Kamus Istilah</span>
+        <i class="bi bi-chevron-down tl-chevron ms-auto"></i>
+      </button>
+      <div class="tl-kamus-panel" id="kamusPanel" hidden>
+        <input type="search" class="tl-input" id="kamusSearch" placeholder="Cari istilah, mis. Posting" autocomplete="off">
+        <div class="tl-kamus-list" id="kamusList"></div>
+      </div>
+    </nav>
+
+    <div class="tl-history">
+      <div class="tl-section-label">Riwayat percakapan</div>
+      <ul class="tl-history-list" id="historyList"></ul>
+      <p class="tl-history-empty" id="historyEmpty">Belum ada percakapan pada sesi ini.</p>
+    </div>
+
+    <div class="tl-sidebar-foot">
+      <i class="bi bi-shield-check"></i>
+      <span>Riwayat hanya tersimpan selama sesi ini. Sumber: Coretaxpedia DJP.</span>
+    </div>
+  </aside>
+  <div class="tl-backdrop" id="backdrop"></div>
+
+  <!-- ============ MAIN ============ -->
+  <main class="tl-main">
+    <header class="tl-topbar">
+      <button class="tl-icon-btn d-lg-none" id="btnOpenSidebar" aria-label="Buka menu"><i class="bi bi-list"></i></button>
+      <div class="tl-topbar-title" id="chatTitle"></div>
+    </header>
+
+    <!-- Empty state -->
+    <section class="tl-welcome" id="welcome">
+      <div class="tl-welcome-inner">
+        <h1 class="tl-hero">
+          <img src="/static/img/logo-mark.svg" alt="" width="44" height="44">
+          <span>Ada yang bisa TaxLink bantu?</span>
+        </h1>
+        <p class="tl-hero-sub">Tanyakan langkah pelaporan SPT Tahunan Orang Pribadi melalui Coretax. Jawaban disusun dari Coretaxpedia DJP dan disertai tautan sumber.</p>
+        <div id="composerSlotWelcome"></div>
+        <div class="tl-faq">
+          <div class="tl-section-label">Pertanyaan populer</div>
+          <div id="faqList"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Conversation -->
+    <section class="tl-chat d-none" id="chat">
+      <div class="tl-messages" id="messages" aria-live="polite"></div>
+      <div class="tl-composer-dock">
+        <div id="composerSlotChat"></div>
+      </div>
+    </section>
+
+    <!-- Composer (dipindah antara welcome dan chat oleh app.js) -->
+    <form class="tl-composer" id="composer" autocomplete="off">
+      <div class="tl-kamus-hint" id="kamusHint" hidden>
+        <i class="bi bi-book-half"></i>
+        <span>Mode Kamus Istilah aktif — ketik istilah Coretax untuk melihat artinya.</span>
+      </div>
+      <textarea id="input" rows="1" maxlength="2000" placeholder="Tulis pertanyaan tentang pelaporan SPT Tahunan…" aria-label="Pertanyaan"></textarea>
+      <div class="tl-composer-bar">
+        <div class="tl-mode" role="group" aria-label="Mode">
+          <button type="button" class="tl-mode-btn active" data-mode="tanya"><i class="bi bi-chat-dots"></i>Tanya</button>
+          <button type="button" class="tl-mode-btn" data-mode="kamus"><i class="bi bi-book"></i>Kamus Istilah</button>
+        </div>
+        <button type="submit" class="tl-send" id="btnSend" aria-label="Kirim" disabled><i class="bi bi-arrow-up"></i></button>
+      </div>
+    </form>
+    <p class="tl-disclaimer" id="disclaimer">
+      <i class="bi bi-info-circle"></i>
+      Jangan masukkan data pribadi (NIK, NPWP, nomor telepon, email, kata sandi). TaxLink tidak menghitung pajak dan tidak memeriksa isian SPT.
+    </p>
+  </main>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="/static/js/app.js"></script>
+</body>
+</html>

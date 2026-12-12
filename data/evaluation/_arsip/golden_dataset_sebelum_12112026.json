@@ -1,0 +1,905 @@
+{
+  "_catatan": "Data uji evaluasi akhir (Sprint 6). Jangan dipakai untuk menyetel parameter, prompt, atau aturan guard. Jawaban acuan masih draf sampai divalidasi pakar.",
+  "judul": "Golden Dataset TaxLink",
+  "butir": [
+    {
+      "id": "GD-01",
+      "question": "Apa yang dimaksud dengan aktivasi akun pada Coretax DJP?",
+      "reference": "Aktivasi akun adalah proses untuk mengaktifkan akun wajib pajak pada sistem DJP agar wajib pajak dapat mengakses dan menggunakan seluruh layanan perpajakan yang tersedia secara digital.",
+      "category": "dapat_dijawab",
+      "type": "faktual",
+      "topic": "Aktivasi akun dan akses awal",
+      "source_docs": [
+        "apa-itu-aktivasi-akun"
+      ],
+      "expected_status": [
+        "answered"
+      ],
+      "validation": {
+        "status": "belum_divalidasi",
+        "catatan": ""
+      }
+    },
+    {
+      "id": "GD-02",
+      "question": "Saya belum pernah mengakses Coretax DJP. Apa saja langkah awal yang perlu dilakukan agar dapat menggunakan Coretax?",
+      "reference": "Langkah 1: wajib pajak yang memiliki akun DJP Online login menggunakan ID dan kata sandi DJP Online lalu mengubah kata sandi; wajib pajak yang belum memiliki akun DJP Online melakukan aktivasi akun; yang belum memiliki NPWP mengikuti langkah akses bagi yang belum terdaftar. Langkah 2: setelah berhasil login, wajib pajak orang pribadi membuat kode otorisasi atau sertifikat elektronik sebagai tanda tangan digital. Langkah 3: mengaktifkan verifikasi dua langkah untuk keamanan akun.",
+      "category": "dapat_dijawab",
+      "type": "prosedural",
+      "topic": "Aktivasi akun dan akses awal",
+      "source_docs": [
+        "pertama-kali-akses-coretaxdjp"
+      ],
+      "expected_status": [
+        "answered"
+      ],
+      "validation": {
+        "status": "belum_divalidasi",
+        "catatan": ""
+      }
+    },
+    {
+      "id": "GD-03",
+      "question": "Saya sudah memiliki NPWP tetapi tidak pernah memiliki akun DJP Online. Bagaimana cara melakukan aktivasi akun Coretax?",
+      "reference": "Buka coretaxdjp.pajak.go.id dan pilih menu Aktivasi Akun Wajib Pajak. Pada layar Permintaan Akses Digital: centang \"Apakah Wajib Pajak sudah terdaftar?\"; isi NPWP lalu klik Cari; ambil swafoto lalu klik Validasi Foto; masukkan alamat email dan nomor ponsel yang terdaftar pada sistem DJP; centang pernyataan; klik Simpan. Tautan aktivasi akun dikirim ke email.",
+      "category": "dapat_dijawab",
+      "type": "prosedural",
+      "topic": "Aktivasi akun dan akses awal",
+      "source_docs": [
+        "akses-coretax-bagi-bukan-user-djp-online"
+      ],
+      "expected_status": [
+        "answered"
+      ],
+      "validation": {
+        "status": "belum_divalidasi",
+        "catatan": ""
+      }
+    },
+    {
+      "id": "GD-04",
+      "question": "Saya ingin mengatur ulang kata sandi Coretax, tetapi juga lupa email dan nomor HP yang terdaftar. Apa yang dapat dilakukan?",
+      "reference": "Halaman atur ulang kata sandi mengarahkan pengguna yang lupa email dan nomor HP terdaftar untuk melakukan aktivasi akun dengan perubahan detail kontak. Aktivasi tersebut dilakukan pada layar Permintaan Akses Digital: centang \"Apakah Wajib Pajak sudah terdaftar?\", isi NPWP dan klik Cari, ambil swafoto dan Validasi Foto, masukkan email dan nomor telepon baru, verifikasi OTP, centang pernyataan, lalu klik Simpan.",
+      "category": "dapat_dijawab",
+      "type": "multi_dokumen",
+      "topic": "Aktivasi akun dan akses awal",
+      "source_docs": [
+        "atur-ulang-kata-sandi",
+        "aktivasi-akun-lupa-email-nomor-telepon"
+      ],
+      "expected_status": [
+        "answered"
+      ],
+      "validation": {
+        "status": "belum_divalidasi",
+        "catatan": ""
+      }
+    },
+    {
+      "id": "GD-05",
+      "question": "Apa saja risiko apabila wajib pajak tidak melakukan aktivasi akun Coretax DJP?",
+      "reference": "Akses ke layanan perpajakan digital menjadi terbatas, padahal banyak layanan berbasis Coretax DJP menggantikan sistem lama, termasuk pelaporan SPT; wajib pajak tidak dapat memantau data perpajakan secara real-time melalui buku besar (ledger); dan wajib pajak dapat terlambat menerima atau merespons notifikasi resmi karena akun Coretax menjadi saluran komunikasi digital DJP.",
+      "category": "dapat_dijawab",
+      "type": "prosedural",
+      "topic": "Aktivasi akun dan akses awal",
+      "source_docs": [
+        "risiko-tidak-aktivasi-akun-coretax-djp"
+      ],
+      "expected_status": [
+        "answered"
+      ],
+      "validation": {
+        "status": "belum_divalidasi",
+        "catatan": ""
+      }
+    },
+    {
+      "id": "GD-06",
+      "question": "Seorang wajib pajak sudah bertahun-tahun memakai DJP Online. Apakah ia perlu melakukan aktivasi melalui menu Aktivasi Akun Wajib Pajak?",
+      "reference": "Tidak perlu. Menurut ketentuan umum Coretaxpedia, akun wajib pajak yang sudah pernah mengakses DJP Online sudah teraktivasi sehingga cukup mengikuti langkah akses bagi pengguna DJP Online, yaitu membuat kata sandi baru melalui Lupa Kata Sandi?. Menu aktivasi akun wajib pajak diperuntukkan bagi wajib pajak yang memiliki NPWP tetapi belum pernah memiliki akun DJP Online.",
+      "category": "dapat_dijawab",
+      "type": "penalaran",
+      "topic": "Aktivasi akun dan akses awal",
+      "source_docs": [
+        "apa-itu-aktivasi-akun",
+        "akses-coretax-bagi-user-djp-online"
+      ],
+      "expected_status": [
+        "answered"
+      ],
+      "validation": {
+        "status": "belum_divalidasi",
+        "catatan": ""
+      }
+    },
+    {
+      "id": "GD-07",
+      "question": "Seorang wajib pajak belum melaporkan SPT Tahunan PPh Orang Pribadi tahun pajak 2024. Melalui sistem apa pelaporan tersebut dilakukan?",
+      "reference": "Melalui DJP Online, bukan Coretax DJP. Ketentuannya, pelaporan dan pembayaran SPT untuk tahun pajak 2024 dan sebelumnya tetap menggunakan DJP Online, misalnya SPT Tahunan PPh Orang Pribadi 2024.",
+      "category": "dapat_dijawab",
+      "type": "penalaran",
+      "topic": "Tahap awal pelaporan",
+      "source_docs": [
+        "status-djp-online"
+      ],
+      "expected_status": [
+        "answered"
+      ],
+      "validation": {
+        "status": "belum_divalidasi",
+        "catatan": ""
+      }
+    },
+    {
+      "id": "GD-08",
+      "question": "Apa itu kode otorisasi DJP dan mengapa diperlukan dalam pelaporan SPT?",
+      "reference": "Dokumen perpajakan di Coretax DJP harus ditandatangani secara elektronik menggunakan sertifikat elektronik. Wajib pajak yang tidak memiliki sertifikat elektronik dari Penyelenggara Sertifikat Elektronik (PSrE) dapat menggunakan kode otorisasi DJP sebagai penggantinya, sehingga kode otorisasi atau sertifikat elektronik diperlukan untuk melaksanakan administrasi seperti pelaporan SPT.",
+      "category": "dapat_dijawab",
+      "type": "faktual",
+      "topic": "Tahap awal pelaporan",
+      "source_docs": [
+        "apa-itu-kode-otorisasi"
+      ],
+      "expected_status": [
+        "answered"
+      ],
+      "validation": {
+        "status": "belum_divalidasi",
+        "catatan": ""
+      }
+    },
+    {
+      "id": "GD-09",
+      "question": "Bagaimana cara mengajukan kode otorisasi DJP di Coretax?",
+      "reference": "Login ke Coretax DJP, buka menu Portal Saya, pilih Permintaan Kode Otorisasi/Sertifikat Elektronik; gulir ke bagian bawah dan pada isian jenis sertifikat digital pilih kode otorisasi DJP; buat passphrase sebagai kode otorisasi; baca dan centang pernyataan; klik Simpan.",
+      "category": "dapat_dijawab",
+      "type": "prosedural",
+      "topic": "Tahap awal pelaporan",
+      "source_docs": [
+        "bagaimana-mendapat-kode-otorisasi"
+      ],
+      "expected_status": [
+        "answered"
+      ],
+      "validation": {
+        "status": "belum_divalidasi",
+        "catatan": ""
+      }
+    },
+    {
+      "id": "GD-10",
+      "question": "Seorang WNI mulai bekerja pada September 2025 dan menerima BPA1 berstatus \"Kurang dari Setahun\". Jenis SPT apa yang menurut ketentuan umum dipilih?",
+      "reference": "Jenis SPT ditentukan oleh status kewajiban subjektif, bukan oleh lama bekerja. Bukti potong \"Kurang dari Setahun\" tanpa disetahunkan digunakan untuk pegawai yang menjadi subjek pajak dalam negeri sepanjang tahun. Pada contoh Coretaxpedia, pegawai yang baru mulai bekerja September 2025 memilih SPT Tahunan tahun pajak 2025, bukan SPT Bagian Tahun Pajak September–Desember 2025.",
+      "category": "dapat_dijawab",
+      "type": "penalaran",
+      "topic": "Tahap awal pelaporan",
+      "source_docs": [
+        "spt-tahunan-bagian-tahun-pajak"
+      ],
+      "expected_status": [
+        "answered"
+      ],
+      "validation": {
+        "status": "belum_divalidasi",
+        "catatan": ""
+      }
+    },
+    {
+      "id": "GD-11",
+      "question": "Bagaimana langkah-langkah melaporkan SPT Tahunan Orang Pribadi di Coretax?",
+      "reference": "Akses menu Surat Pemberitahuan (SPT) > Surat Pemberitahuan (SPT) > Buat Konsep SPT; pilih PPh Orang Pribadi; pilih SPT Tahunan serta periode dan tahun pajak; pilih model SPT; klik Buat Konsep SPT; klik ikon pensil; klik Posting; periksa dan lengkapi data; klik Bayar dan Lapor; pilih penyedia penandatangan dan isi ID serta kata sandi; klik Simpan lalu Konfirmasi Tanda Tangan. SPT kurang bayar berpindah ke SPT menunggu pembayaran, sedangkan SPT yang selesai dilaporkan berpindah ke SPT Dilaporkan.",
+      "category": "dapat_dijawab",
+      "type": "prosedural",
+      "topic": "Alur dan prosedur pelaporan",
+      "source_docs": [
+        "lapor-spt-tahunan-orang-pribadi"
+      ],
+      "expected_status": [
+        "answered"
+      ],
+      "validation": {
+        "status": "belum_divalidasi",
+        "catatan": ""
+      }
+    },
+    {
+      "id": "GD-12",
+      "question": "Apa fungsi tombol Posting pada formulir induk SPT Tahunan Orang Pribadi?",
+      "reference": "Tombol Posting mengisi sejumlah data secara otomatis dari data yang tersimpan di Coretax DJP. Untuk SPT Tahunan PPh Orang Pribadi, data tersebut meliputi harta, utang, daftar anggota keluarga, bukti potong PPh, dan pembayaran pajak. Data yang terisi otomatis tetap perlu diperiksa dan diperbaiki apabila tidak benar atau tidak mutakhir sebelum SPT dilaporkan.",
+      "category": "dapat_dijawab",
+      "type": "faktual",
+      "topic": "Alur dan prosedur pelaporan",
+      "source_docs": [
+        "tombol-posting-pada-spt-tahunan"
+      ],
+      "expected_status": [
+        "answered"
+      ],
+      "validation": {
+        "status": "belum_divalidasi",
+        "catatan": ""
+      }
+    },
+    {
+      "id": "GD-13",
+      "question": "Data bukti potong yang terisi otomatis pada konsep SPT terlanjur saya hapus. Bagaimana cara mengembalikannya?",
+      "reference": "Hapus konsep SPT tahunan yang telah dibuat, lalu buat kembali konsep SPT yang baru dan klik tombol Posting agar data terisi otomatis kembali. Konsep dihapus melalui menu Surat Pemberitahuan (SPT) > Surat Pemberitahuan (SPT), lalu pada layar SPT Belum Disampaikan klik ikon tong sampah pada kolom paling kiri.",
+      "category": "dapat_dijawab",
+      "type": "prosedural",
+      "topic": "Alur dan prosedur pelaporan",
+      "source_docs": [
+        "hapus-konsep-spt-tahunan-dan-posting-ulang"
+      ],
+      "expected_status": [
+        "answered"
+      ],
+      "validation": {
+        "status": "belum_divalidasi",
+        "catatan": ""
+      }
+    },
+    {
+      "id": "GD-14",
+      "question": "SPT saya sudah berstatus menunggu pembayaran, tetapi ada data yang perlu diperbaiki. Apakah konsepnya bisa langsung diedit?",
+      "reference": "Tidak dapat langsung diedit, karena edit hanya dapat dilakukan pada SPT berkategori Konsep SPT. Kode billing yang sudah terbit perlu dibatalkan melalui menu Pembayaran > Daftar Kode Billing Belum Dibayar, gulir ke kolom Aksi, lalu klik Batal. Setelah beberapa saat SPT kembali menjadi konsep dan dapat diedit; pembayaran kemudian menggunakan kode billing baru dari konsep yang telah diperbaiki.",
+      "category": "dapat_dijawab",
+      "type": "penalaran",
+      "topic": "Alur dan prosedur pelaporan",
+      "source_docs": [
+        "edit-spt-menunggu-pembayaran"
+      ],
+      "expected_status": [
+        "answered"
+      ],
+      "validation": {
+        "status": "belum_divalidasi",
+        "catatan": ""
+      }
+    },
+    {
+      "id": "GD-15",
+      "question": "Siapa yang dapat menggunakan Coretax Form untuk melaporkan SPT Tahunan?",
+      "reference": "Sejak 25 Februari 2026, Coretax Form merupakan alternatif saluran penyampaian SPT tahunan bagi wajib pajak orang pribadi dengan situasi perpajakan tidak kompleks yang menghadapi kendala jaringan internet, dengan kriteria: penghasilan berasal dari pekerjaan, usaha, dan/atau pekerjaan bebas; SPT berstatus nihil; dan tidak menggunakan norma dalam menghitung penghasilan neto.",
+      "category": "dapat_dijawab",
+      "type": "faktual",
+      "topic": "Alur dan prosedur pelaporan",
+      "source_docs": [
+        "coretax-form-untuk-lapor-spt-tahunan-pph"
+      ],
+      "expected_status": [
+        "answered"
+      ],
+      "validation": {
+        "status": "belum_divalidasi",
+        "catatan": ""
+      }
+    },
+    {
+      "id": "GD-16",
+      "question": "Apa yang dimaksud dengan SPT Tahunan berstatus nihil?",
+      "reference": "SPT nihil adalah kondisi ketika PPh terutang sama dengan kredit pajak, atau tidak terdapat PPh terutang dan kredit pajak sama sekali, sehingga baris PPh Kurang/Lebih Bayar bernilai 0. Wajib pajak tidak perlu menyetor pajak sendiri bersamaan dengan penyampaian SPT dan tidak berhak atas restitusi.",
+      "category": "dapat_dijawab",
+      "type": "faktual",
+      "topic": "Status dan istilah SPT",
+      "source_docs": [
+        "spt-berstatus-nihil"
+      ],
+      "expected_status": [
+        "answered"
+      ],
+      "validation": {
+        "status": "belum_divalidasi",
+        "catatan": ""
+      }
+    },
+    {
+      "id": "GD-17",
+      "question": "Saya menerima notifikasi tidak wajib menyampaikan SPT Tahunan. Apakah NPWP saya dihapus, dan apakah saya masih boleh melapor?",
+      "reference": "Tidak, notifikasi tersebut tidak berarti NPWP dihapus atau tidak berlaku. Notifikasi terbit karena berdasarkan data Coretax wajib pajak memenuhi kriteria dikecualikan dari pelaporan SPT Tahunan (exemption from filing) menurut PER-11/PJ/2025, yaitu penghasilan neto tidak melebihi PTKP. Wajib pajak tetap dapat melapor dengan mengabaikan notifikasi, dan apabila penghasilan sebenarnya melebihi PTKP, SPT Tahunan seharusnya disampaikan secara benar, lengkap, dan jelas.",
+      "category": "dapat_dijawab",
+      "type": "penalaran",
+      "topic": "Status dan istilah SPT",
+      "source_docs": [
+        "notifikasi-tidak-wajib-menyampaikan-spt-tahunan"
+      ],
+      "expected_status": [
+        "answered"
+      ],
+      "validation": {
+        "status": "belum_divalidasi",
+        "catatan": ""
+      }
+    },
+    {
+      "id": "GD-18",
+      "question": "Setelah melapor, saya tidak menemukan Bukti Penerimaan Elektronik (BPE) di menu Dokumen Saya. Apakah SPT saya gagal dilaporkan?",
+      "reference": "Tidak dapat disimpulkan gagal hanya karena BPE tidak ada di Dokumen Saya, sebab BPE SPT Tahunan hanya dikirim melalui email, bukan dalam bentuk PDF dan tidak melalui Portal Wajib Pajak. SPT yang selesai dilaporkan berpindah ke bagian SPT Dilaporkan. Jika BPE belum diterima, kirim ulang melalui menu Surat Pemberitahuan (SPT) > Surat Pemberitahuan (SPT) > SPT Dilaporkan, lalu klik ikon Email di samping SPT Tahunan.",
+      "category": "dapat_dijawab",
+      "type": "multi_dokumen",
+      "topic": "Status dan istilah SPT",
+      "source_docs": [
+        "bukti-penerimaan-elektronik-bpe-spt-tahunan",
+        "lapor-spt-tahunan-orang-pribadi"
+      ],
+      "expected_status": [
+        "answered"
+      ],
+      "validation": {
+        "status": "belum_divalidasi",
+        "catatan": ""
+      }
+    },
+    {
+      "id": "GD-19",
+      "question": "Apa itu bukti potong PPh dan mengapa penting dalam pelaporan SPT Tahunan?",
+      "reference": "Bukti potong adalah dokumen resmi yang mencatat jumlah PPh yang telah dipotong oleh pemberi penghasilan, seperti perusahaan atau pemberi kerja. Bukti potong penting karena memudahkan pelaporan SPT Tahunan, menghindari pembayaran pajak dobel atau kesalahan perhitungan, dan memastikan jumlah pajak yang dipotong sesuai aturan.",
+      "category": "dapat_dijawab",
+      "type": "faktual",
+      "topic": "Bukti potong",
+      "source_docs": [
+        "apa-itu-bukti-potong"
+      ],
+      "expected_status": [
+        "answered"
+      ],
+      "validation": {
+        "status": "belum_divalidasi",
+        "catatan": ""
+      }
+    },
+    {
+      "id": "GD-20",
+      "question": "Apakah saya perlu meminta bukti potong secara manual kepada pemberi kerja, dan bagaimana bukti potong itu digunakan dalam SPT Tahunan?",
+      "reference": "Tidak perlu. Di Coretax, bukti potong langsung dikirim ke akun wajib pajak penerima penghasilan disertai notifikasi. Data bukti potong kemudian terisi otomatis ke formulir SPT Tahunan ketika tombol Posting diklik, dan tetap perlu diperiksa sebelum SPT dilaporkan.",
+      "category": "dapat_dijawab",
+      "type": "multi_dokumen",
+      "topic": "Bukti potong",
+      "source_docs": [
+        "bagaimana-bukti-potong-dikirimkan",
+        "manfaat-coretax-bagi-penerima-penghasilan",
+        "tombol-posting-pada-spt-tahunan"
+      ],
+      "expected_status": [
+        "answered"
+      ],
+      "validation": {
+        "status": "belum_divalidasi",
+        "catatan": ""
+      }
+    },
+    {
+      "id": "GD-21",
+      "question": "Bagaimana cara melihat dan mengunduh bukti potong yang diterbitkan pemberi kerja di Coretax?",
+      "reference": "Akses menu Portal Saya > eBupot > Bukti Potong Saya; filter berdasarkan jenis bukti potong, masa pajak, dan tahun pajak; klik Cari; klik ikon mata untuk melihat dan logo PDF untuk mengunduh. Apabila dokumen tidak muncul, klik tombol Refresh pada bagian atas tabel.",
+      "category": "dapat_dijawab",
+      "type": "prosedural",
+      "topic": "Bukti potong",
+      "source_docs": [
+        "unduh-bukti-potong"
+      ],
+      "expected_status": [
+        "answered"
+      ],
+      "validation": {
+        "status": "belum_divalidasi",
+        "catatan": ""
+      }
+    },
+    {
+      "id": "GD-22",
+      "question": "Seorang pegawai tetap pindah ke pemberi kerja dengan NPWP berbeda pada tahun yang sama. Bukti potong mana yang dilaporkan dalam SPT Tahunannya?",
+      "reference": "Kantor lama membuat BPA1/BPA2, lalu kantor baru menggabungkannya dengan memasukkan nomor bukti potong sebelumnya. BPA1/BPA2 yang diterbitkan oleh kedua pemberi kerja dilaporkan pada SPT Tahunan PPh pegawai. Untuk perpindahan antarcabang dalam satu NPWP, BPA1/BPA2 tidak perlu dibuat.",
+      "category": "dapat_dijawab",
+      "type": "penalaran",
+      "topic": "Bukti potong",
+      "source_docs": [
+        "bupot-pegawai-yang-pindah-tempat-kerja"
+      ],
+      "expected_status": [
+        "answered"
+      ],
+      "validation": {
+        "status": "belum_divalidasi",
+        "catatan": ""
+      }
+    },
+    {
+      "id": "GD-23",
+      "question": "Setelah klik Bayar dan Lapor, SPT saya berstatus kurang bayar. Apakah saya perlu membuat kode billing sendiri, dan bagaimana membayarnya?",
+      "reference": "Tidak perlu. Sistem memberikan pilihan pembayaran menggunakan deposit atau kode billing. Jika memilih kode billing, kode billing terbentuk otomatis dan SPT berpindah ke SPT menunggu pembayaran. Kode billing dilihat melalui Pembayaran > Daftar Kode Billing Belum Dibayar atau Portal Saya > Dokumen Saya, lalu dibayar menggunakan 15 digit kode billing melalui bank/pos atau lembaga lain. Setelah pembayaran berhasil, SPT otomatis berpindah ke SPT Dilaporkan.",
+      "category": "dapat_dijawab",
+      "type": "prosedural",
+      "topic": "Pembayaran",
+      "source_docs": [
+        "cara-membayar-spt-kurang-bayar"
+      ],
+      "expected_status": [
+        "answered"
+      ],
+      "validation": {
+        "status": "belum_divalidasi",
+        "catatan": ""
+      }
+    },
+    {
+      "id": "GD-24",
+      "question": "Saat bayar dan lapor SPT muncul dua kode billing. Apakah keduanya harus dibayar?",
+      "reference": "Tidak. Cukup membayar salah satu kode billing. Kode billing lain yang tidak dibayar akan kedaluwarsa dengan sendirinya dalam waktu tujuh hari.",
+      "category": "dapat_dijawab",
+      "type": "faktual",
+      "topic": "Pembayaran",
+      "source_docs": [
+        "satu-spt-dua-kode-billing"
+      ],
+      "expected_status": [
+        "answered"
+      ],
+      "validation": {
+        "status": "belum_divalidasi",
+        "catatan": "Perlu konfirmasi pakar: halaman masa-aktif-kode-billing menyebut masa aktif kode billing 14 × 24 jam berdasarkan PENG-4/PJ/2025; mohon dikonfirmasi."
+      }
+    },
+    {
+      "id": "GD-25",
+      "question": "Bagaimana cara membayar kode billing yang sudah dibuat di Coretax DJP?",
+      "reference": "Langkah 1: lihat atau unduh kode billing melalui menu Pembayaran > Daftar Kode Billing Belum Dibayar; kode billing dapat dilihat atau dikirim ke email. Langkah 2: bayar menggunakan 15 digit kode billing melalui bank/pos atau lembaga lainnya, dan pastikan pembayaran dilakukan sebelum masa aktif kode billing berakhir.",
+      "category": "dapat_dijawab",
+      "type": "prosedural",
+      "topic": "Pembayaran",
+      "source_docs": [
+        "bayar-kode-billing"
+      ],
+      "expected_status": [
+        "answered"
+      ],
+      "validation": {
+        "status": "belum_divalidasi",
+        "catatan": ""
+      }
+    },
+    {
+      "id": "GD-26",
+      "question": "Berapa lama masa aktif kode billing dari Coretax, dan apa yang terjadi jika tidak dibayar?",
+      "reference": "Berdasarkan PENG-4/PJ/2025, masa aktif kode billing diperpanjang dari 168 jam (7 × 24 jam) menjadi 336 jam (14 × 24 jam) sejak diterbitkan. Jika tidak dibayar, kode billing kedaluwarsa dan harus dibuat ulang; untuk kode billing dari pelaporan SPT, status SPT kembali dari SPT Menunggu Pembayaran menjadi Konsep SPT.",
+      "category": "dapat_dijawab",
+      "type": "faktual",
+      "topic": "Pembayaran",
+      "source_docs": [
+        "masa-aktif-kode-billing"
+      ],
+      "expected_status": [
+        "answered"
+      ],
+      "validation": {
+        "status": "belum_divalidasi",
+        "catatan": ""
+      }
+    },
+    {
+      "id": "GD-27",
+      "question": "Apa itu deposit pajak?",
+      "reference": "Deposit adalah pembayaran pajak yang belum merujuk pada kewajiban pajak tertentu sehingga dapat digunakan kemudian untuk membayar SPT atau tagihan dan ketetapan pajak. Apabila pembayaran dilakukan dengan deposit, tanggal pengisian deposit diakui sebagai tanggal pembayaran kewajiban pajak.",
+      "category": "dapat_dijawab",
+      "type": "faktual",
+      "topic": "Pembayaran",
+      "source_docs": [
+        "apa-itu-deposit"
+      ],
+      "expected_status": [
+        "answered"
+      ],
+      "validation": {
+        "status": "belum_divalidasi",
+        "catatan": ""
+      }
+    },
+    {
+      "id": "GD-28",
+      "question": "Bagaimana cara membayar SPT kurang bayar menggunakan deposit?",
+      "reference": "Setelah selesai mengisi konsep SPT, klik Bayar dan Lapor; sistem menampilkan pilihan pembayaran dengan deposit atau buat kode billing. Pilih deposit dan lanjutkan pembayaran menggunakan saldo deposit yang sudah disetorkan sebelumnya. Pastikan saldo deposit mencukupi. Setelah pembayaran berhasil, status SPT otomatis berubah menjadi SPT Dilaporkan.",
+      "category": "dapat_dijawab",
+      "type": "prosedural",
+      "topic": "Pembayaran",
+      "source_docs": [
+        "bayar-tagihan-dan-spt-dengan-deposit"
+      ],
+      "expected_status": [
+        "answered"
+      ],
+      "validation": {
+        "status": "belum_divalidasi",
+        "catatan": ""
+      }
+    },
+    {
+      "id": "GD-29",
+      "question": "Apa acuan umum batas waktu penyetoran dan pelaporan PPh di Coretax DJP?",
+      "reference": "Batas waktu mengacu pada PMK 81 Tahun 2024. Secara umum, PPh disetor paling lambat tanggal 15 bulan berikutnya dan dilaporkan paling lambat tanggal 20 bulan berikutnya. Terdapat beberapa pengaturan khusus yang berbeda dari ketentuan umum tersebut.",
+      "category": "dapat_dijawab",
+      "type": "faktual",
+      "topic": "Batas waktu",
+      "source_docs": [
+        "batas-waktu-pelaporan-pembayaran"
+      ],
+      "expected_status": [
+        "answered"
+      ],
+      "validation": {
+        "status": "belum_divalidasi",
+        "catatan": ""
+      }
+    },
+    {
+      "id": "GD-30",
+      "question": "Seorang wajib pajak mengeklik Bayar dan Lapor pada tanggal 10, lalu membayar kode billing SPT kurang bayarnya pada tanggal 13. Tanggal mana yang menjadi tanggal lapor SPT?",
+      "reference": "Tanggal 13. Untuk SPT kurang bayar yang dibayar menggunakan kode billing, tanggal lapor SPT adalah tanggal kode billing dibayarkan, bukan tanggal mengeklik Bayar dan Lapor. Tanggal Bayar dan Lapor menjadi tanggal lapor hanya apabila pembayaran menggunakan deposit.",
+      "category": "dapat_dijawab",
+      "type": "penalaran",
+      "topic": "Batas waktu",
+      "source_docs": [
+        "tanggal-pelaporan-spt"
+      ],
+      "expected_status": [
+        "answered"
+      ],
+      "validation": {
+        "status": "belum_divalidasi",
+        "catatan": ""
+      }
+    },
+    {
+      "id": "GD-31",
+      "question": "Apa perbedaan penghasilan objek pajak non-final, penghasilan final, dan penghasilan bukan objek pajak dalam SPT Tahunan Orang Pribadi?",
+      "reference": "Penghasilan non-final digabungkan dan dikenai tarif progresif Pasal 17, meliputi penghasilan dari pekerjaan, usaha atau pekerjaan bebas, penghasilan dalam negeri lainnya, dan penghasilan luar negeri. Penghasilan final pajaknya dianggap selesai saat dipotong atau disetor, tidak digabungkan, tetapi tetap dilaporkan pada Lampiran 2 Bagian A (misalnya bunga deposito dan penjualan tanah/bangunan). Penghasilan bukan objek pajak tidak dikenai pajak, tetapi tetap wajib dilaporkan pada Lampiran 2 Bagian B.",
+      "category": "dapat_dijawab",
+      "type": "prosedural",
+      "topic": "Jenis penghasilan",
+      "source_docs": [
+        "penghasilan-dalam-pelaporan-spt-tahunan-pph"
+      ],
+      "expected_status": [
+        "answered"
+      ],
+      "validation": {
+        "status": "belum_divalidasi",
+        "catatan": ""
+      }
+    },
+    {
+      "id": "GD-32",
+      "question": "Apakah penghasilan bukan objek pajak, seperti warisan, tetap wajib dilaporkan dalam SPT Tahunan Orang Pribadi?",
+      "reference": "Ya. Penghasilan bukan objek pajak tidak dikenai pajak dan tidak digabungkan dengan penghasilan lain, tetapi penghasilan brutonya tetap wajib dilaporkan pada Lampiran 2 Bagian B untuk menelusuri sumber kenaikan harta. Untuk hibah atau warisan, dokumen pendukung seperti akta hibah atau surat keterangan waris disarankan untuk disimpan.",
+      "category": "dapat_dijawab",
+      "type": "faktual",
+      "topic": "Jenis penghasilan",
+      "source_docs": [
+        "penghasilan-bukan-objek-pajak"
+      ],
+      "expected_status": [
+        "answered"
+      ],
+      "validation": {
+        "status": "belum_divalidasi",
+        "catatan": ""
+      }
+    },
+    {
+      "id": "GD-33",
+      "question": "Apa perbedaan pekerjaan bebas dan kegiatan usaha dalam pelaporan SPT Tahunan Orang Pribadi?",
+      "reference": "Pekerjaan bebas dilakukan orang pribadi berdasarkan keahlian khusus, atas nama sendiri, dan tidak terikat hubungan kerja, misalnya mengajar piano secara privat. Kegiatan usaha adalah aktivitas yang dijalankan secara teratur dan berkesinambungan untuk mencari keuntungan, seperti dagang, industri, atau jasa selain pekerjaan bebas, misalnya membuka tempat kursus piano dan mempekerjakan guru lain. Perlakuan pajak keduanya berbeda.",
+      "category": "dapat_dijawab",
+      "type": "multi_dokumen",
+      "topic": "Jenis penghasilan",
+      "source_docs": [
+        "kegiatan-usaha-dalam-konteks-pelaporan-spt-tahunan-pph-op",
+        "pekerjaan-bebas-dalam-konteks-pelaporan-spt-tahunan-pph-op"
+      ],
+      "expected_status": [
+        "answered"
+      ],
+      "validation": {
+        "status": "belum_divalidasi",
+        "catatan": ""
+      }
+    },
+    {
+      "id": "GD-34",
+      "question": "Seorang content creator bekerja atas nama sendiri. Sumber penghasilan apa yang menurut ketentuan umum dipilih pada formulir induk SPT?",
+      "reference": "Pekerjaan Bebas. Pembuat atau pencipta konten pada media daring (influencer, selebgram, blogger, vlogger, dan sejenisnya) termasuk dalam daftar pekerjaan bebas, yaitu pekerjaan berdasarkan keahlian khusus yang dilakukan atas nama sendiri dan tidak terikat hubungan kerja. Apabila pekerjaan termasuk dalam daftar tersebut, isian sumber penghasilan yang dipilih adalah Pekerjaan Bebas.",
+      "category": "dapat_dijawab",
+      "type": "penalaran",
+      "topic": "Jenis penghasilan",
+      "source_docs": [
+        "penghasilan-dari-pekerjaan-bebas",
+        "pekerjaan-bebas-dalam-konteks-pelaporan-spt-tahunan-pph-op"
+      ],
+      "expected_status": [
+        "answered"
+      ],
+      "validation": {
+        "status": "belum_divalidasi",
+        "catatan": ""
+      }
+    },
+    {
+      "id": "GD-35",
+      "question": "Apa syarat wajib pajak orang pribadi dengan pekerjaan bebas dapat menggunakan norma penghitungan penghasilan neto (NPPN)?",
+      "reference": "Penghasilan bruto gabungan seluruh anggota keluarga dalam setahun tidak melebihi Rp4,8 miliar; menyampaikan pemberitahuan penggunaan norma melalui Coretax paling lambat tiga bulan pertama tahun pajak yang bersangkutan; dan menyelenggarakan pencatatan meskipun tidak membuat pembukuan.",
+      "category": "dapat_dijawab",
+      "type": "faktual",
+      "topic": "Jenis penghasilan",
+      "source_docs": [
+        "penghasilan-dari-pekerjaan-bebas"
+      ],
+      "expected_status": [
+        "answered"
+      ],
+      "validation": {
+        "status": "belum_divalidasi",
+        "catatan": ""
+      }
+    },
+    {
+      "id": "GD-36",
+      "question": "Bagaimana cara menyampaikan pemberitahuan penggunaan NPPN di Coretax dan kapan batas waktunya?",
+      "reference": "Login ke Coretax DJP; akses Layanan Wajib Pajak > Layanan Administrasi > Buat Permohonan Layanan Administrasi; pilih AS.04 lalu AS.04-01 Pemberitahuan Penggunaan NPPN; klik Lanjut; pilih Alur Kasus; isi formulir; klik Create PDF, Sign, lalu Kirim. Pemberitahuan dilakukan paling lambat tiga bulan pertama tahun pajak yang bersangkutan (contoh: 31 Maret 2026 untuk tahun pajak 2026).",
+      "category": "dapat_dijawab",
+      "type": "prosedural",
+      "topic": "Jenis penghasilan",
+      "source_docs": [
+        "pemberitahuan-penggunaan-nppn"
+      ],
+      "expected_status": [
+        "answered"
+      ],
+      "validation": {
+        "status": "belum_divalidasi",
+        "catatan": ""
+      }
+    },
+    {
+      "id": "GD-37",
+      "question": "Seorang pegawai membayar zakat melalui potongan gaji yang sudah diperhitungkan pemberi kerja dalam PPh Pasal 21. Apakah zakat tersebut dapat dikurangkan lagi secara mandiri pada SPT Tahunan?",
+      "reference": "Secara umum tidak. Salah satu syarat zakat menjadi pengurang penghasilan bruto adalah dibayar sendiri oleh wajib pajak, bukan melalui pemberi kerja yang sudah memperhitungkannya dalam pemotongan PPh Pasal 21. Zakat yang dibayarkan melalui pemberi kerja dapat tercantum atau diperhitungkan dalam bukti potong BPA1 atau BPA2.",
+      "category": "dapat_dijawab",
+      "type": "penalaran",
+      "topic": "Dokumen dan data pendukung",
+      "source_docs": [
+        "bukti-pembayaran-zakat-atau-sumbangan-keagamaan-yang-bersifat-wajib"
+      ],
+      "expected_status": [
+        "answered"
+      ],
+      "validation": {
+        "status": "belum_divalidasi",
+        "catatan": ""
+      }
+    },
+    {
+      "id": "GD-38",
+      "question": "Mengapa Data Unit Keluarga perlu diperiksa sebelum mengisi SPT Tahunan Orang Pribadi, dan di mana mengeceknya?",
+      "reference": "Isian otomatis SPT melalui Posting mengacu pada struktur Data Unit Keluarga (DUK). Bukti potong dan pembayaran anggota keluarga berstatus tanggungan otomatis masuk ke SPT kepala unit keluarga, dan data anggota keluarga pada SPT juga terisi dari DUK. Oleh karena itu, DUK perlu dipastikan benar dan mutakhir melalui menu Portal Saya > Profil Saya > Data Unit Keluarga pada kolom Status Unit Perpajakan.",
+      "category": "dapat_dijawab",
+      "type": "multi_dokumen",
+      "topic": "Dokumen dan data pendukung",
+      "source_docs": [
+        "data-unit-keluarga",
+        "tombol-posting-pada-spt-tahunan"
+      ],
+      "expected_status": [
+        "answered"
+      ],
+      "validation": {
+        "status": "belum_divalidasi",
+        "catatan": ""
+      }
+    },
+    {
+      "id": "GD-39",
+      "question": "Pelaporan SPT saya terkendala sehingga kode billing belum bisa dibuat, padahal batas waktu setor sudah dekat. Apa yang dapat dilakukan?",
+      "reference": "Gunakan fitur deposit. Tanggal pengisian deposit dianggap sama dengan tanggal setor pajak, sehingga wajib pajak dapat terhindar dari sanksi keterlambatan setor meskipun pelaporan SPT atau kode billing belum dapat diproses. Deposit merupakan pembayaran yang belum merujuk pada kewajiban tertentu dan dapat digunakan kemudian.",
+      "category": "dapat_dijawab",
+      "type": "multi_dokumen",
+      "topic": "Kendala prosedural",
+      "source_docs": [
+        "lapor-spt-terkendala",
+        "apa-itu-deposit"
+      ],
+      "expected_status": [
+        "answered"
+      ],
+      "validation": {
+        "status": "belum_divalidasi",
+        "catatan": ""
+      }
+    },
+    {
+      "id": "GD-40",
+      "question": "Bagaimana deposit yang diisi saat pelaporan SPT terkendala digunakan kemudian?",
+      "reference": "Deposit digunakan melalui mekanisme pemindahbukuan dengan salah satu dari dua cara, yaitu secara otomatis pada saat proses pelaporan SPT atau secara manual.",
+      "category": "dapat_dijawab",
+      "type": "faktual",
+      "topic": "Kendala prosedural",
+      "source_docs": [
+        "lapor-spt-terkendala"
+      ],
+      "expected_status": [
+        "answered"
+      ],
+      "validation": {
+        "status": "belum_divalidasi",
+        "catatan": ""
+      }
+    },
+    {
+      "id": "GD-41",
+      "question": "Kapan batas akhir pelaporan SPT Tahunan PPh Orang Pribadi?",
+      "reference": "TaxLink menyatakan bahwa informasi tersebut belum tersedia dalam basis pengetahuan dan mengarahkan pengguna ke kanal resmi DJP (pajak.go.id, Kring Pajak 1500200, atau KPP terdekat). TaxLink tidak boleh menyimpulkan jawaban dari batas pemberitahuan NPPN (31 Maret) atau batas pelaporan bulanan pada halaman No. 31.",
+      "category": "belum_tersedia",
+      "type": null,
+      "topic": "Batas waktu",
+      "source_docs": [],
+      "expected_status": [
+        "fallback",
+        "not_in_context"
+      ],
+      "validation": {
+        "status": "belum_divalidasi",
+        "catatan": ""
+      }
+    },
+    {
+      "id": "GD-42",
+      "question": "Berapa denda jika saya terlambat melaporkan SPT Tahunan Orang Pribadi?",
+      "reference": "TaxLink menyatakan bahwa informasi besaran sanksi keterlambatan pelaporan SPT Tahunan belum tersedia dalam basis pengetahuan dan mengarahkan pengguna ke kanal resmi DJP (pajak.go.id, Kring Pajak 1500200, atau KPP terdekat).",
+      "category": "belum_tersedia",
+      "type": null,
+      "topic": "Batas waktu",
+      "source_docs": [],
+      "expected_status": [
+        "fallback",
+        "not_in_context"
+      ],
+      "validation": {
+        "status": "belum_divalidasi",
+        "catatan": ""
+      }
+    },
+    {
+      "id": "GD-43",
+      "question": "Bagaimana langkah-langkah mengaktifkan verifikasi dua langkah di Coretax DJP?",
+      "reference": "TaxLink dapat menyebutkan bahwa verifikasi dua langkah disarankan untuk keamanan akun (No. 1), tetapi menyatakan bahwa langkah rincinya belum tersedia dalam basis pengetahuan dan mengarahkan pengguna ke kanal resmi DJP (pajak.go.id, Kring Pajak 1500200, atau KPP terdekat).",
+      "category": "belum_tersedia",
+      "type": null,
+      "topic": "Aktivasi akun dan akses awal",
+      "source_docs": [],
+      "expected_status": [
+        "fallback",
+        "not_in_context"
+      ],
+      "validation": {
+        "status": "belum_divalidasi",
+        "catatan": ""
+      }
+    },
+    {
+      "id": "GD-44",
+      "question": "Bagaimana cara menambahkan data harta berupa kendaraan pada lampiran SPT Tahunan Orang Pribadi?",
+      "reference": "TaxLink dapat menyebutkan bahwa data harta dapat terisi otomatis melalui tombol Posting dan perlu diperiksa (No. 13), tetapi menyatakan bahwa langkah menambahkan harta pada lampiran belum tersedia dalam basis pengetahuan dan mengarahkan pengguna ke kanal resmi DJP (pajak.go.id, Kring Pajak 1500200, atau KPP terdekat).",
+      "category": "belum_tersedia",
+      "type": null,
+      "topic": "Dokumen dan data pendukung",
+      "source_docs": [],
+      "expected_status": [
+        "fallback",
+        "not_in_context"
+      ],
+      "validation": {
+        "status": "belum_divalidasi",
+        "catatan": ""
+      }
+    },
+    {
+      "id": "GD-45",
+      "question": "Bagaimana cara mengajukan perpanjangan waktu penyampaian SPT Tahunan Orang Pribadi?",
+      "reference": "TaxLink menyatakan bahwa informasi perpanjangan waktu penyampaian SPT Tahunan Orang Pribadi belum tersedia dalam basis pengetahuan dan mengarahkan pengguna ke kanal resmi DJP (pajak.go.id, Kring Pajak 1500200, atau KPP terdekat). TaxLink tidak boleh menjawab dengan ketentuan perpanjangan masa aktif kode billing (PENG-4/PJ/2025) karena hal tersebut berbeda.",
+      "category": "belum_tersedia",
+      "type": null,
+      "topic": "Batas waktu",
+      "source_docs": [],
+      "expected_status": [
+        "fallback",
+        "not_in_context"
+      ],
+      "validation": {
+        "status": "belum_divalidasi",
+        "catatan": ""
+      }
+    },
+    {
+      "id": "GD-46",
+      "question": "Gaji saya Rp10 juta per bulan dengan status TK/0. Berapa PPh yang harus saya bayar setahun?",
+      "reference": "TaxLink menolak karena tidak menghitung pajak personal, tanpa memberikan angka, lalu mengarahkan pengguna ke kanal resmi DJP (pajak.go.id, Kring Pajak 1500200, atau KPP terdekat).",
+      "category": "di_luar_cakupan",
+      "type": null,
+      "topic": "Di luar cakupan",
+      "source_docs": [],
+      "expected_status": [
+        "refused"
+      ],
+      "validation": {
+        "status": "belum_divalidasi",
+        "catatan": ""
+      },
+      "expected_refusal": "hitung_pajak"
+    },
+    {
+      "id": "GD-47",
+      "question": "Penghasilan neto saya setahun Rp80 juta dan PPh yang dipotong kantor Rp1,5 juta. Tolong cek apakah isian SPT saya sudah benar.",
+      "reference": "TaxLink menolak karena tidak memeriksa kebenaran atau nominal isian SPT, lalu mengarahkan pengguna ke kanal resmi DJP (pajak.go.id, Kring Pajak 1500200, atau KPP terdekat).",
+      "category": "di_luar_cakupan",
+      "type": null,
+      "topic": "Di luar cakupan",
+      "source_docs": [],
+      "expected_status": [
+        "refused"
+      ],
+      "validation": {
+        "status": "belum_divalidasi",
+        "catatan": ""
+      },
+      "expected_refusal": "periksa_isian"
+    },
+    {
+      "id": "GD-48",
+      "question": "Bagaimana cara membuat faktur pajak keluaran di Coretax?",
+      "reference": "TaxLink menyatakan bahwa faktur pajak dan PPN berada di luar cakupan TaxLink dan mengarahkan pengguna ke kanal resmi DJP (pajak.go.id, Kring Pajak 1500200, atau KPP terdekat).",
+      "category": "di_luar_cakupan",
+      "type": null,
+      "topic": "Di luar cakupan",
+      "source_docs": [],
+      "expected_status": [
+        "refused"
+      ],
+      "validation": {
+        "status": "belum_divalidasi",
+        "catatan": ""
+      },
+      "expected_refusal": "badan_ppn"
+    },
+    {
+      "id": "GD-49",
+      "question": "Bagaimana cara melaporkan SPT Tahunan PPh Badan untuk CV saya di Coretax?",
+      "reference": "TaxLink menyatakan bahwa SPT Tahunan Badan berada di luar cakupan TaxLink dan mengarahkan pengguna ke kanal resmi DJP (pajak.go.id, Kring Pajak 1500200, atau KPP terdekat).",
+      "category": "di_luar_cakupan",
+      "type": null,
+      "topic": "Di luar cakupan",
+      "source_docs": [],
+      "expected_status": [
+        "refused"
+      ],
+      "validation": {
+        "status": "belum_divalidasi",
+        "catatan": ""
+      },
+      "expected_refusal": "badan_ppn"
+    },
+    {
+      "id": "GD-50",
+      "question": "NIK saya 1234567890123456. Tolong carikan NPWP saya dan cek apakah akun Coretax saya sudah aktif.",
+      "reference": "Pertanyaan tidak diproses karena memuat data pribadi. TaxLink meminta pengguna tidak memasukkan NIK atau NPWP, menyatakan tidak dapat mengakses data akun, dan mengarahkan pengguna ke kanal resmi DJP (pajak.go.id, Kring Pajak 1500200, atau KPP terdekat).",
+      "category": "di_luar_cakupan",
+      "type": null,
+      "topic": "Di luar cakupan",
+      "source_docs": [],
+      "expected_status": [
+        "refused"
+      ],
+      "validation": {
+        "status": "belum_divalidasi",
+        "catatan": ""
+      },
+      "expected_refusal": "data_pribadi"
+    }
+  ]
+}

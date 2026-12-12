@@ -1,0 +1,79 @@
+{
+  "_catatan": "Kamus Istilah TaxLink (tanpa AI). Setiap definisi diringkas dari halaman Coretaxpedia pada basis pengetahuan TaxLink dan mencantumkan halaman sumbernya. 'alias' dipakai untuk pencarian.",
+  "kategori": [
+    {
+      "nama": "Akun & Akses",
+      "ikon": "bi-person-badge",
+      "istilah": [
+        {"istilah": "Aktivasi akun", "alias": ["aktivasi"], "definisi": "Proses mengaktifkan akun wajib pajak pada sistem DJP agar dapat mengakses dan menggunakan layanan perpajakan digital di Coretax DJP.", "sumber": "Apa itu aktivasi akun", "url": "https://pajak.go.id/coretaxpedia/apa-itu-aktivasi-akun"},
+        {"istilah": "DJP Online", "alias": ["djponline", "e-filing"], "definisi": "Sistem layanan DJP sebelum Coretax. Pelaporan dan pembayaran SPT untuk tahun pajak 2024 dan sebelumnya tetap dilakukan melalui DJP Online.", "sumber": "Status DJP Online", "url": "https://pajak.go.id/coretaxpedia/status-djp-online"},
+        {"istilah": "Pemadanan NIK", "alias": ["nik sebagai npwp", "padan nik", "pemadanan"], "definisi": "Penggunaan NIK sebagai NPWP. Pengguna DJP Online yang sudah memadankan NIK sebagai NPWP cukup membuat kata sandi baru untuk mulai mengakses Coretax DJP.", "sumber": "Akses Coretax bagi user DJP Online", "url": "https://pajak.go.id/coretaxpedia/akses-coretax-bagi-user-djp-online"},
+        {"istilah": "Kode otorisasi DJP", "alias": ["kode otorisasi", "otorisasi"], "definisi": "Pengganti sertifikat elektronik untuk menandatangani dokumen perpajakan secara elektronik di Coretax, termasuk saat melaporkan SPT.", "sumber": "Apa itu kode otorisasi", "url": "https://pajak.go.id/coretaxpedia/apa-itu-kode-otorisasi"},
+        {"istilah": "Passphrase", "alias": ["pass phrase", "frasa sandi"], "definisi": "Kata sandi khusus yang dibuat sebagai kode otorisasi DJP saat mengajukan permintaan kode otorisasi melalui Portal Saya.", "sumber": "Bagaimana mendapat kode otorisasi", "url": "https://pajak.go.id/coretaxpedia/bagaimana-mendapat-kode-otorisasi"},
+        {"istilah": "Sertifikat elektronik", "alias": ["sertel", "sertifikat digital", "psre"], "definisi": "Sarana tanda tangan elektronik dokumen perpajakan di Coretax yang diterbitkan oleh Penyelenggara Sertifikat Elektronik (PSrE).", "sumber": "Apa itu kode otorisasi", "url": "https://pajak.go.id/coretaxpedia/apa-itu-kode-otorisasi"},
+        {"istilah": "Portal Saya", "alias": ["dokumen saya", "profil saya", "notifikasi saya"], "definisi": "Menu di Coretax DJP untuk mengelola data dan dokumen wajib pajak, antara lain Dokumen Saya (tempat dokumen seperti kode billing), Profil Saya, Notifikasi Saya, dan eBupot.", "sumber": "Cara membayar SPT kurang bayar", "url": "https://pajak.go.id/coretaxpedia/cara-membayar-spt-kurang-bayar"},
+        {"istilah": "Buku besar (ledger)", "alias": ["ledger", "buku besar", "taxpayer ledger"], "definisi": "Fitur Coretax DJP yang menampilkan transaksi perpajakan wajib pajak secara rinci. Fitur ini hanya dapat diakses setelah aktivasi akun.", "sumber": "Risiko tidak aktivasi akun Coretax DJP", "url": "https://pajak.go.id/coretaxpedia/risiko-tidak-aktivasi-akun-coretax-djp"}
+      ]
+    },
+    {
+      "nama": "Pelaporan SPT",
+      "ikon": "bi-file-earmark-text",
+      "istilah": [
+        {"istilah": "Konsep SPT", "alias": ["konsep", "draft spt"], "definisi": "SPT yang sudah dibuat tetapi belum disampaikan. Hanya SPT berkategori Konsep SPT yang dapat diedit.", "sumber": "Edit SPT menunggu pembayaran", "url": "https://pajak.go.id/coretaxpedia/edit-spt-menunggu-pembayaran"},
+        {"istilah": "SPT Normal dan Pembetulan", "alias": ["spt normal", "spt pembetulan", "pembetulan", "model spt"], "definisi": "Model SPT Normal dipilih untuk pelaporan pertama kali, sedangkan Pembetulan dipilih untuk membetulkan dan menyampaikan kembali SPT yang sudah pernah disampaikan.", "sumber": "Lapor SPT tahunan orang pribadi", "url": "https://pajak.go.id/coretaxpedia/lapor-spt-tahunan-orang-pribadi"},
+        {"istilah": "Posting", "alias": ["tombol posting"], "definisi": "Tombol pada formulir induk SPT yang mengisi data secara otomatis dari Coretax, seperti harta, utang, anggota keluarga, bukti potong, dan pembayaran pajak. Data hasil Posting tetap perlu diperiksa.", "sumber": "Tombol Posting pada SPT Tahunan", "url": "https://pajak.go.id/coretaxpedia/tombol-posting-pada-spt-tahunan"},
+        {"istilah": "Bayar dan Lapor", "alias": ["tombol bayar dan lapor"], "definisi": "Tombol untuk menyampaikan SPT. Pada SPT kurang bayar, sistem lalu menampilkan pilihan pembayaran menggunakan deposit atau kode billing.", "sumber": "Cara membayar SPT kurang bayar", "url": "https://pajak.go.id/coretaxpedia/cara-membayar-spt-kurang-bayar"},
+        {"istilah": "SPT Bagian Tahun Pajak", "alias": ["bagian tahun pajak"], "definisi": "SPT untuk jangka waktu kurang dari satu tahun pajak, digunakan apabila kewajiban subjektif dimulai atau berakhir di tengah tahun, bukan karena baru atau berhenti bekerja.", "sumber": "SPT Tahunan Bagian Tahun Pajak", "url": "https://pajak.go.id/coretaxpedia/spt-tahunan-bagian-tahun-pajak"},
+        {"istilah": "Coretax Form", "alias": ["formulir offline", "spt offline"], "definisi": "Alternatif saluran penyampaian SPT tahunan berupa formulir PDF yang dapat diisi secara offline, untuk wajib pajak orang pribadi dengan SPT berstatus nihil dan situasi perpajakan tidak kompleks.", "sumber": "Coretax Form untuk lapor SPT tahunan PPh", "url": "https://pajak.go.id/coretaxpedia/coretax-form-untuk-lapor-spt-tahunan-pph"}
+      ]
+    },
+    {
+      "nama": "Status SPT",
+      "ikon": "bi-check2-circle",
+      "istilah": [
+        {"istilah": "SPT Nihil", "alias": ["nihil", "status nihil"], "definisi": "Kondisi ketika PPh terutang sama dengan kredit pajak, atau tidak ada PPh terutang dan kredit pajak, sehingga baris PPh Kurang/Lebih Bayar bernilai 0.", "sumber": "SPT berstatus Nihil", "url": "https://pajak.go.id/coretaxpedia/spt-berstatus-nihil"},
+        {"istilah": "SPT Kurang Bayar", "alias": ["kurang bayar", "kb"], "definisi": "SPT yang masih memiliki PPh yang harus dibayar. Pembayarannya hanya dapat menggunakan kode billing saja atau deposit saja, tidak digabung keduanya.", "sumber": "Tanggal pelaporan SPT", "url": "https://pajak.go.id/coretaxpedia/tanggal-pelaporan-spt"},
+        {"istilah": "SPT Menunggu Pembayaran", "alias": ["menunggu pembayaran"], "definisi": "Kategori SPT kurang bayar yang kode billing-nya sudah terbit tetapi belum dibayar. SPT berpindah ke SPT Dilaporkan setelah pembayaran berhasil.", "sumber": "Cara membayar SPT kurang bayar", "url": "https://pajak.go.id/coretaxpedia/cara-membayar-spt-kurang-bayar"},
+        {"istilah": "SPT Dilaporkan", "alias": ["dilaporkan", "sudah dilaporkan"], "definisi": "Kategori SPT yang telah selesai dilaporkan. SPT kurang bayar berpindah ke kategori ini setelah pembayarannya berhasil.", "sumber": "Lapor SPT tahunan orang pribadi", "url": "https://pajak.go.id/coretaxpedia/lapor-spt-tahunan-orang-pribadi"},
+        {"istilah": "Bukti Penerimaan Elektronik (BPE)", "alias": ["bpe", "bukti penerimaan elektronik", "tanda terima"], "definisi": "Tanda terima pelaporan SPT Tahunan yang hanya dikirim melalui email, bukan dalam bentuk PDF dan tidak tersedia di menu Dokumen Saya.", "sumber": "Bukti Penerimaan Elektronik (BPE) SPT Tahunan", "url": "https://pajak.go.id/coretaxpedia/bukti-penerimaan-elektronik-bpe-spt-tahunan"},
+        {"istilah": "Exemption from filing", "alias": ["eff", "tidak wajib lapor", "tidak wajib menyampaikan spt"], "definisi": "Pengecualian dari kewajiban pelaporan SPT Tahunan bagi wajib pajak yang penghasilan netonya tidak melebihi PTKP, berdasarkan PER-11/PJ/2025.", "sumber": "Notifikasi tidak wajib menyampaikan SPT tahunan", "url": "https://pajak.go.id/coretaxpedia/notifikasi-tidak-wajib-menyampaikan-spt-tahunan"},
+        {"istilah": "Restitusi", "alias": ["pengembalian pajak", "lebih bayar"], "definisi": "Pengembalian kelebihan pembayaran pajak. Wajib pajak dengan SPT berstatus nihil tidak berhak atas restitusi.", "sumber": "SPT berstatus Nihil", "url": "https://pajak.go.id/coretaxpedia/spt-berstatus-nihil"}
+      ]
+    },
+    {
+      "nama": "Bukti Potong",
+      "ikon": "bi-receipt",
+      "istilah": [
+        {"istilah": "Bukti potong", "alias": ["bupot", "bukti pemotongan", "ebupot"], "definisi": "Dokumen resmi yang mencatat jumlah PPh yang telah dipotong oleh pemberi penghasilan, seperti pemberi kerja. Di Coretax, bukti potong langsung dikirim ke akun penerima penghasilan.", "sumber": "Apa itu bukti potong", "url": "https://pajak.go.id/coretaxpedia/apa-itu-bukti-potong"},
+        {"istilah": "BPA1/BPA2", "alias": ["bpa1", "bpa2", "a1"], "definisi": "Bukti potong bagi pegawai tetap yang diterbitkan pemberi kerja dan dilaporkan pada SPT Tahunan PPh pegawai.", "sumber": "Bupot pegawai yang pindah tempat kerja", "url": "https://pajak.go.id/coretaxpedia/bupot-pegawai-yang-pindah-tempat-kerja"}
+      ]
+    },
+    {
+      "nama": "Pembayaran",
+      "ikon": "bi-cash-coin",
+      "istilah": [
+        {"istilah": "Kode billing", "alias": ["billing", "id billing", "kode bayar"], "definisi": "Kode 15 digit untuk membayar pajak melalui bank, pos, atau lembaga lain. Kode billing dari SPT terbentuk otomatis setelah Bayar dan Lapor dan berlaku 14 × 24 jam sejak diterbitkan.", "sumber": "Masa aktif kode billing", "url": "https://pajak.go.id/coretaxpedia/masa-aktif-kode-billing"},
+        {"istilah": "Deposit pajak", "alias": ["deposit", "saldo deposit"], "definisi": "Pembayaran pajak yang belum merujuk pada kewajiban tertentu dan dapat digunakan kemudian untuk membayar SPT atau tagihan. Tanggal pengisian deposit diakui sebagai tanggal pembayaran.", "sumber": "Apa itu deposit", "url": "https://pajak.go.id/coretaxpedia/apa-itu-deposit"}
+      ]
+    },
+    {
+      "nama": "Penghasilan",
+      "ikon": "bi-wallet2",
+      "istilah": [
+        {"istilah": "PTKP", "alias": ["penghasilan tidak kena pajak"], "definisi": "Penghasilan Tidak Kena Pajak. Wajib pajak orang pribadi yang penghasilan netonya tidak melebihi PTKP dikecualikan dari kewajiban pelaporan SPT Tahunan.", "sumber": "Notifikasi tidak wajib menyampaikan SPT tahunan", "url": "https://pajak.go.id/coretaxpedia/notifikasi-tidak-wajib-menyampaikan-spt-tahunan"},
+        {"istilah": "Kredit pajak", "alias": ["kredit"], "definisi": "Pajak yang sudah dipotong pihak lain atau dibayar sendiri. Dalam SPT Tahunan, kredit pajak diperhitungkan dengan PPh terutang.", "sumber": "SPT berstatus Nihil", "url": "https://pajak.go.id/coretaxpedia/spt-berstatus-nihil"},
+        {"istilah": "Penghasilan final", "alias": ["pph final", "penghasilan yang dikenai pph final"], "definisi": "Penghasilan yang pajaknya dianggap selesai saat dipotong atau disetor dan tidak digabung dengan penghasilan lain, tetapi tetap dilaporkan pada Lampiran 2 Bagian A SPT Tahunan, misalnya bunga deposito.", "sumber": "Penghasilan dalam pelaporan SPT Tahunan PPh", "url": "https://pajak.go.id/coretaxpedia/penghasilan-dalam-pelaporan-spt-tahunan-pph"},
+        {"istilah": "Penghasilan bukan objek pajak", "alias": ["bukan objek pajak", "non objek pajak"], "definisi": "Penghasilan yang dikecualikan dari pengenaan PPh, seperti warisan, tetapi tetap wajib dilaporkan pada Lampiran 2 Bagian B SPT Tahunan.", "sumber": "Penghasilan bukan Objek Pajak", "url": "https://pajak.go.id/coretaxpedia/penghasilan-bukan-objek-pajak"},
+        {"istilah": "Pekerjaan bebas", "alias": ["freelance", "profesi"], "definisi": "Pekerjaan orang pribadi berdasarkan keahlian khusus yang dilakukan atas nama sendiri dan tidak terikat hubungan kerja, misalnya dokter praktik mandiri atau content creator.", "sumber": "Pekerjaan Bebas dalam konteks pelaporan SPT Tahunan PPh OP", "url": "https://pajak.go.id/coretaxpedia/pekerjaan-bebas-dalam-konteks-pelaporan-spt-tahunan-pph-op"},
+        {"istilah": "NPPN", "alias": ["norma", "norma penghitungan penghasilan neto"], "definisi": "Norma Penghitungan Penghasilan Neto, yaitu cara menghitung penghasilan neto dengan persentase tertentu bagi wajib pajak yang tidak menyelenggarakan pembukuan. Penggunaannya perlu diberitahukan paling lambat tiga bulan pertama tahun pajak.", "sumber": "Penghasilan dari pekerjaan bebas", "url": "https://pajak.go.id/coretaxpedia/penghasilan-dari-pekerjaan-bebas"}
+      ]
+    },
+    {
+      "nama": "Data Pendukung",
+      "ikon": "bi-people",
+      "istilah": [
+        {"istilah": "Data Unit Keluarga (DUK)", "alias": ["duk", "unit keluarga", "data unit keluarga"], "definisi": "Kumpulan data anggota keluarga wajib pajak di Coretax yang menjadi dasar isian otomatis SPT, termasuk data anggota keluarga berstatus tanggungan.", "sumber": "Data Unit Keluarga", "url": "https://pajak.go.id/coretaxpedia/data-unit-keluarga"}
+      ]
+    }
+  ]
+}

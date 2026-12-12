@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="TaxLink">
+  <defs>
+    <linearGradient id="tl-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#2F5BD3"/>
+      <stop offset="1" stop-color="#1E3A8A"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#tl-bg)"/>
+  <!-- mata rantai kuning (belakang) -->
+  <rect x="25" y="17" width="28" height="15" rx="7.5" fill="none" stroke="#FFC629" stroke-width="5" transform="rotate(-45 39 24.5)"/>
+  <!-- mata rantai putih (depan) -->
+  <rect x="11" y="32" width="28" height="15" rx="7.5" fill="none" stroke="#FFFFFF" stroke-width="5" transform="rotate(-45 25 39.5)"/>
+  <!-- potongan kuning di atas rantai putih agar terlihat saling mengait -->
+  <path d="M33.6 28.6 L36.4 31.4" stroke="#FFC629" stroke-width="5" stroke-linecap="round" transform="rotate(0)"/>
+</svg>

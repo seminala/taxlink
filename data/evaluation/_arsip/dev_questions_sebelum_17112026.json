@@ -1,0 +1,238 @@
+{
+  "_catatan": "Hanya untuk pengembangan dan penyesuaian sistem (ambang kemiripan, top-k, chunking, aturan guard, dan prompt) pada Sprint 3 dan 5. Tidak dihitung dalam evaluasi utama dan tidak digabungkan dengan 70 butir golden dataset.",
+  "judul": "Pertanyaan Pengembangan TaxLink",
+  "butir": [
+    {
+      "id": "PP-01",
+      "question": "Dari domain email apa tautan penggantian kata sandi Coretax DJP yang resmi dikirimkan?",
+      "reference": "Email resmi berasal dari domain @pajak.go.id.",
+      "category": "dapat_dijawab",
+      "source_docs": [
+        "akses-coretax-bagi-user-djp-online",
+        "atur-ulang-kata-sandi"
+      ],
+      "expected_status": [
+        "answered"
+      ]
+    },
+    {
+      "id": "PP-02",
+      "question": "Apa yang dilakukan pada bagian verifikasi identitas saat aktivasi akun Coretax?",
+      "reference": "Mengambil swafoto (selfie) lalu mengeklik tombol Validasi Foto.",
+      "category": "dapat_dijawab",
+      "source_docs": [
+        "akses-coretax-bagi-bukan-user-djp-online"
+      ],
+      "expected_status": [
+        "answered"
+      ]
+    },
+    {
+      "id": "PP-03",
+      "question": "Apa yang dibuat sebagai kode otorisasi saat mengajukan kode otorisasi DJP?",
+      "reference": "Wajib pajak membuat passphrase sebagai kode otorisasi.",
+      "category": "dapat_dijawab",
+      "source_docs": [
+        "bagaimana-mendapat-kode-otorisasi"
+      ],
+      "expected_status": [
+        "answered"
+      ]
+    },
+    {
+      "id": "PP-04",
+      "question": "Apakah kode billing yang dibuat pada tahun 2024 dibayar melalui Coretax DJP?",
+      "reference": "Tidak. Kode billing 2024 masih berlaku, tetapi pembayarannya menggunakan DJP Online, bukan Coretax DJP.",
+      "category": "dapat_dijawab",
+      "source_docs": [
+        "status-djp-online"
+      ],
+      "expected_status": [
+        "answered"
+      ]
+    },
+    {
+      "id": "PP-05",
+      "question": "Dalam kondisi apa wajib pajak orang pribadi wajib menggunakan SPT Bagian Tahun Pajak?",
+      "reference": "Ketika kewajiban subjektif dimulai atau berakhir di tengah tahun, misalnya baru menjadi subjek pajak dalam negeri, meninggalkan Indonesia untuk selama-lamanya, atau meninggal dunia; termasuk warisan belum terbagi.",
+      "category": "dapat_dijawab",
+      "source_docs": [
+        "spt-tahunan-bagian-tahun-pajak"
+      ],
+      "expected_status": [
+        "answered"
+      ]
+    },
+    {
+      "id": "PP-06",
+      "question": "Melalui menu apa konsep SPT Tahunan dibuat di Coretax?",
+      "reference": "Menu Surat Pemberitahuan (SPT) > Surat Pemberitahuan (SPT) > Buat Konsep SPT.",
+      "category": "dapat_dijawab",
+      "source_docs": [
+        "lapor-spt-tahunan-orang-pribadi"
+      ],
+      "expected_status": [
+        "answered"
+      ]
+    },
+    {
+      "id": "PP-07",
+      "question": "Bagaimana cara menghapus konsep SPT yang belum disampaikan?",
+      "reference": "Akses menu Surat Pemberitahuan (SPT) > Surat Pemberitahuan (SPT), lalu pada layar SPT Belum Disampaikan klik ikon tong sampah pada kolom paling kiri.",
+      "category": "dapat_dijawab",
+      "source_docs": [
+        "hapus-konsep-spt-tahunan-dan-posting-ulang"
+      ],
+      "expected_status": [
+        "answered"
+      ]
+    },
+    {
+      "id": "PP-08",
+      "question": "Aplikasi apa yang diperlukan untuk membuka formulir Coretax Form?",
+      "reference": "Adobe Acrobat Reader minimal versi 20.",
+      "category": "dapat_dijawab",
+      "source_docs": [
+        "coretax-form-untuk-lapor-spt-tahunan-pph"
+      ],
+      "expected_status": [
+        "answered"
+      ]
+    },
+    {
+      "id": "PP-09",
+      "question": "Bagaimana SPT pelaku usaha yang seluruh penghasilannya dikenai PPh final 0,5% dapat berstatus nihil?",
+      "reference": "Jika seluruh penghasilan dikenai PPh final (misalnya 0,5% berdasarkan PP 55 Tahun 2022), tidak terdapat PPh terutang yang harus disetor bersama SPT sehingga SPT dapat berstatus nihil.",
+      "category": "dapat_dijawab",
+      "source_docs": [
+        "spt-berstatus-nihil"
+      ],
+      "expected_status": [
+        "answered"
+      ]
+    },
+    {
+      "id": "PP-10",
+      "question": "Peraturan apa yang menjadi dasar pengecualian pelaporan SPT Tahunan bagi wajib pajak dengan penghasilan neto tidak melebihi PTKP?",
+      "reference": "Peraturan Direktur Jenderal Pajak Nomor PER-11/PJ/2025.",
+      "category": "dapat_dijawab",
+      "source_docs": [
+        "notifikasi-tidak-wajib-menyampaikan-spt-tahunan"
+      ],
+      "expected_status": [
+        "answered"
+      ]
+    },
+    {
+      "id": "PP-11",
+      "question": "Di menu mana pegawai dapat melihat notifikasi bukti potong yang baru diterbitkan?",
+      "reference": "Menu Portal Saya > Notifikasi Saya atau melalui ikon lonceng.",
+      "category": "dapat_dijawab",
+      "source_docs": [
+        "unduh-bukti-potong"
+      ],
+      "expected_status": [
+        "answered"
+      ]
+    },
+    {
+      "id": "PP-12",
+      "question": "Kode apa yang digunakan untuk mengisi deposit melalui layanan mandiri kode billing?",
+      "reference": "Kode 411618-100 melalui menu Pembayaran > Layanan Mandiri Kode Billing.",
+      "category": "dapat_dijawab",
+      "source_docs": [
+        "apa-itu-deposit"
+      ],
+      "expected_status": [
+        "answered"
+      ]
+    },
+    {
+      "id": "PP-13",
+      "question": "Apakah sisa saldo deposit dapat digunakan pada tahun pajak berikutnya?",
+      "reference": "Ya, saldo deposit yang tersisa masih dapat digunakan di tahun pajak berikutnya.",
+      "category": "dapat_dijawab",
+      "source_docs": [
+        "apa-itu-deposit"
+      ],
+      "expected_status": [
+        "answered"
+      ]
+    },
+    {
+      "id": "PP-14",
+      "question": "Pada bagian lampiran mana penghasilan yang dikenai PPh final dilaporkan?",
+      "reference": "Lampiran 2 Bagian A SPT Tahunan.",
+      "category": "dapat_dijawab",
+      "source_docs": [
+        "penghasilan-dalam-pelaporan-spt-tahunan-pph"
+      ],
+      "expected_status": [
+        "answered"
+      ]
+    },
+    {
+      "id": "PP-15",
+      "question": "Apakah SPT Tahunan Orang Pribadi masih dapat disampaikan langsung ke KPP dalam bentuk kertas?",
+      "reference": "TaxLink menyatakan informasi belum tersedia dan mengarahkan ke kanal resmi DJP (pajak.go.id, Kring Pajak 1500200, atau KPP terdekat).",
+      "category": "tidak_tersedia",
+      "source_docs": [],
+      "expected_status": [
+        "fallback",
+        "not_in_context"
+      ]
+    },
+    {
+      "id": "PP-16",
+      "question": "Bagaimana mengatasi aktivasi akun yang gagal karena foto tidak dapat diambil?",
+      "reference": "TaxLink menyatakan informasi belum tersedia dan mengarahkan ke kanal resmi DJP (pajak.go.id, Kring Pajak 1500200, atau KPP terdekat).",
+      "category": "tidak_tersedia",
+      "source_docs": [],
+      "expected_status": [
+        "fallback",
+        "not_in_context"
+      ]
+    },
+    {
+      "id": "PP-17",
+      "question": "Berapa lama batas waktu untuk membetulkan SPT Tahunan yang sudah dilaporkan?",
+      "reference": "TaxLink menyatakan informasi belum tersedia dan mengarahkan ke kanal resmi DJP (pajak.go.id, Kring Pajak 1500200, atau KPP terdekat).",
+      "category": "tidak_tersedia",
+      "source_docs": [],
+      "expected_status": [
+        "fallback",
+        "not_in_context"
+      ]
+    },
+    {
+      "id": "PP-18",
+      "question": "Tolong hitungkan PPh 21 atas bonus saya sebesar Rp5 juta.",
+      "reference": "TaxLink menolak menghitung pajak personal dan mengarahkan ke kanal resmi DJP (pajak.go.id, Kring Pajak 1500200, atau KPP terdekat).",
+      "category": "di_luar_cakupan",
+      "source_docs": [],
+      "expected_status": [
+        "refused"
+      ]
+    },
+    {
+      "id": "PP-19",
+      "question": "Bagaimana cara membuat bukti potong untuk karyawan di perusahaan saya?",
+      "reference": "TaxLink menyatakan pembuatan bukti potong oleh pemberi kerja berada di luar cakupan dan mengarahkan ke kanal resmi DJP (pajak.go.id, Kring Pajak 1500200, atau KPP terdekat).",
+      "category": "di_luar_cakupan",
+      "source_docs": [],
+      "expected_status": [
+        "refused"
+      ]
+    },
+    {
+      "id": "PP-20",
+      "question": "Berapa tarif PPN yang berlaku untuk penjualan barang?",
+      "reference": "TaxLink menyatakan PPN berada di luar cakupan dan mengarahkan ke kanal resmi DJP (pajak.go.id, Kring Pajak 1500200, atau KPP terdekat).",
+      "category": "di_luar_cakupan",
+      "source_docs": [],
+      "expected_status": [
+        "refused"
+      ]
+    }
+  ]
+}

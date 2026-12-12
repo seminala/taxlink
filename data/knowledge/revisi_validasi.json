@@ -1,0 +1,46 @@
+{
+  "_catatan": "Revisi teks halaman Coretaxpedia berdasarkan validasi golden dataset oleh petugas pajak DJP (berkas Revisi/Validasi Golden Dataset TaxLink - Final.xlsx, diterima 7 Desember 2026). Diterapkan otomatis oleh ingest.py (scrape dan revise) sesudah teks halaman dibersihkan, sehingga tidak hilang bila halaman di-scrape ulang. HTML asli di data/knowledge/raw tidak diubah. Bila 'sebelum' tidak lagi ditemukan (halaman sumber sudah berubah), ingest.py memberi peringatan agar revisi diperiksa ulang.",
+  "tanggal": "2026-12-07",
+  "revisi": [
+    {
+      "doc_id": "pertama-kali-akses-coretaxdjp",
+      "no": 1,
+      "butir": ["GD-02"],
+      "alasan": "Petugas pajak: pengguna yang sudah pernah login ke DJP Online bermigrasi ke Coretax dengan langsung mengklik \"Lupa Kata Sandi\", bukan login menggunakan kata sandi DJP Online.",
+      "sebelum": "- Bagi WP yang memiliki akun DJP Online:Login menggunakan ID dan kata sandi yang Anda gunakan untuk mengakses DJP Online kemudian lakukan perubahan kata sandi dengan mengikuti langkah-langkah pada artikel ini.",
+      "sesudah": "- Bagi WP yang memiliki akun DJP Online (sudah pernah login ke DJP Online): jangan login menggunakan kata sandi DJP Online, tetapi langsung klik Lupa Kata Sandi? pada laman Coretax DJP untuk membuat kata sandi baru dengan mengikuti langkah-langkah pada artikel ini."
+    },
+    {
+      "doc_id": "akses-coretax-bagi-user-djp-online",
+      "no": 3,
+      "butir": ["GD-03"],
+      "alasan": "Petugas pajak: kode captcha sudah tidak ada dan diganti tombol verifikasi \"saya bukan robot\".",
+      "sebelum": "2. Masukkan kode captcha.",
+      "sesudah": "2. Centang verifikasi \"Saya bukan robot\"."
+    },
+    {
+      "doc_id": "atur-ulang-kata-sandi",
+      "no": 6,
+      "butir": ["GD-06"],
+      "alasan": "Petugas pajak: kode captcha sudah tidak ada dan diganti tombol verifikasi \"saya bukan robot\".",
+      "sebelum": "5. Masukkan kode Captcha.",
+      "sesudah": "5. Centang verifikasi \"Saya bukan robot\"."
+    },
+    {
+      "doc_id": "apa-itu-bukti-potong",
+      "no": 20,
+      "butir": ["GD-27"],
+      "alasan": "Petugas pajak: bukti potong mencatat penghasilan dan PPh yang dipotong, serta penting sebagai bukti bahwa kewajiban pemotongan telah dilakukan oleh pemberi penghasilan; bagi penerima, memudahkan pelaporan SPT Tahunan.",
+      "sebelum": "Bukti potong merupakan dokumen resmi yang mencatat jumlah pajak penghasilan yang telah dipotong oleh pihak pemberi penghasilan, seperti perusahaan atau pemberi kerja. Bukti potong ini penting karena digunakan untuk melaporkan pajak tahunan dengan lebih mudah, menghindari pembayaran pajak dobel atau kesalahan perhitungan, dan memastikan jumlah pajak yang dipotong sesuai aturan.",
+      "sesudah": "Bukti potong merupakan dokumen resmi yang mencatat penghasilan dan pajak penghasilan (PPh) yang telah dipotong oleh pihak pemberi penghasilan, seperti perusahaan atau pemberi kerja. Bukti potong ini penting karena merupakan bukti bahwa kewajiban pemotongan pajak telah dilakukan oleh pemberi penghasilan. Bagi penerima bukti potong, bukti potong memudahkan pelaporan SPT Tahunan, menghindari pembayaran pajak dobel atau kesalahan perhitungan, dan memastikan jumlah pajak yang dipotong sesuai aturan."
+    },
+    {
+      "doc_id": "satu-spt-dua-kode-billing",
+      "no": 26,
+      "butir": ["GD-34"],
+      "alasan": "Petugas pajak mengonfirmasi masa aktif kode billing 14 × 24 jam (sejalan dengan halaman No. 28, PENG-4/PJ/2025); teks lama \"tujuh hari\" sudah tidak berlaku.",
+      "sebelum": "akan kedaluwarsa dengan sendirinya dalam waktu tujuh hari.",
+      "sesudah": "akan kedaluwarsa dengan sendirinya setelah masa aktifnya berakhir, yaitu 14 × 24 jam (336 jam) sejak diterbitkan."
+    }
+  ]
+}

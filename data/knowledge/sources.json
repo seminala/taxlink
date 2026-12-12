@@ -1,0 +1,211 @@
+{
+  "_catatan": "Daftar 41 halaman Coretaxpedia yang menjadi basis pengetahuan TaxLink (Tabel 4 BAB III). Urutan 'no' dipakai sebagai nomor dokumen.",
+  "base_url": "https://pajak.go.id/coretaxpedia/",
+  "dokumen": [
+    {
+      "no": 1,
+      "slug": "pertama-kali-akses-coretaxdjp",
+      "topic": "Aktivasi akun dan akses awal"
+    },
+    {
+      "no": 2,
+      "slug": "apa-itu-aktivasi-akun",
+      "topic": "Aktivasi akun dan akses awal"
+    },
+    {
+      "no": 3,
+      "slug": "akses-coretax-bagi-user-djp-online",
+      "topic": "Aktivasi akun dan akses awal"
+    },
+    {
+      "no": 4,
+      "slug": "akses-coretax-bagi-bukan-user-djp-online",
+      "topic": "Aktivasi akun dan akses awal"
+    },
+    {
+      "no": 5,
+      "slug": "aktivasi-akun-lupa-email-nomor-telepon",
+      "topic": "Aktivasi akun dan akses awal"
+    },
+    {
+      "no": 6,
+      "slug": "atur-ulang-kata-sandi",
+      "topic": "Aktivasi akun dan akses awal"
+    },
+    {
+      "no": 7,
+      "slug": "risiko-tidak-aktivasi-akun-coretax-djp",
+      "topic": "Aktivasi akun dan akses awal"
+    },
+    {
+      "no": 8,
+      "slug": "status-djp-online",
+      "topic": "Tahap awal pelaporan"
+    },
+    {
+      "no": 9,
+      "slug": "apa-itu-kode-otorisasi",
+      "topic": "Tahap awal pelaporan"
+    },
+    {
+      "no": 10,
+      "slug": "bagaimana-mendapat-kode-otorisasi",
+      "topic": "Tahap awal pelaporan"
+    },
+    {
+      "no": 11,
+      "slug": "spt-tahunan-bagian-tahun-pajak",
+      "topic": "Tahap awal pelaporan"
+    },
+    {
+      "no": 12,
+      "slug": "lapor-spt-tahunan-orang-pribadi",
+      "topic": "Alur dan prosedur pelaporan"
+    },
+    {
+      "no": 13,
+      "slug": "tombol-posting-pada-spt-tahunan",
+      "topic": "Alur dan prosedur pelaporan"
+    },
+    {
+      "no": 14,
+      "slug": "hapus-konsep-spt-tahunan-dan-posting-ulang",
+      "topic": "Alur dan prosedur pelaporan"
+    },
+    {
+      "no": 15,
+      "slug": "edit-spt-menunggu-pembayaran",
+      "topic": "Alur dan prosedur pelaporan"
+    },
+    {
+      "no": 16,
+      "slug": "coretax-form-untuk-lapor-spt-tahunan-pph",
+      "topic": "Alur dan prosedur pelaporan"
+    },
+    {
+      "no": 17,
+      "slug": "spt-berstatus-nihil",
+      "topic": "Status dan istilah SPT"
+    },
+    {
+      "no": 18,
+      "slug": "notifikasi-tidak-wajib-menyampaikan-spt-tahunan",
+      "topic": "Status dan istilah SPT"
+    },
+    {
+      "no": 19,
+      "slug": "bukti-penerimaan-elektronik-bpe-spt-tahunan",
+      "topic": "Status dan istilah SPT"
+    },
+    {
+      "no": 20,
+      "slug": "apa-itu-bukti-potong",
+      "topic": "Bukti potong"
+    },
+    {
+      "no": 21,
+      "slug": "bagaimana-bukti-potong-dikirimkan",
+      "topic": "Bukti potong"
+    },
+    {
+      "no": 22,
+      "slug": "manfaat-coretax-bagi-penerima-penghasilan",
+      "topic": "Bukti potong"
+    },
+    {
+      "no": 23,
+      "slug": "unduh-bukti-potong",
+      "topic": "Bukti potong"
+    },
+    {
+      "no": 24,
+      "slug": "bupot-pegawai-yang-pindah-tempat-kerja",
+      "topic": "Bukti potong"
+    },
+    {
+      "no": 25,
+      "slug": "cara-membayar-spt-kurang-bayar",
+      "topic": "Pembayaran"
+    },
+    {
+      "no": 26,
+      "slug": "satu-spt-dua-kode-billing",
+      "topic": "Pembayaran"
+    },
+    {
+      "no": 27,
+      "slug": "bayar-kode-billing",
+      "topic": "Pembayaran"
+    },
+    {
+      "no": 28,
+      "slug": "masa-aktif-kode-billing",
+      "topic": "Pembayaran"
+    },
+    {
+      "no": 29,
+      "slug": "apa-itu-deposit",
+      "topic": "Pembayaran"
+    },
+    {
+      "no": 30,
+      "slug": "bayar-tagihan-dan-spt-dengan-deposit",
+      "topic": "Pembayaran"
+    },
+    {
+      "no": 31,
+      "slug": "batas-waktu-pelaporan-pembayaran",
+      "topic": "Batas waktu"
+    },
+    {
+      "no": 32,
+      "slug": "tanggal-pelaporan-spt",
+      "topic": "Batas waktu"
+    },
+    {
+      "no": 33,
+      "slug": "penghasilan-dalam-pelaporan-spt-tahunan-pph",
+      "topic": "Jenis penghasilan"
+    },
+    {
+      "no": 34,
+      "slug": "penghasilan-bukan-objek-pajak",
+      "topic": "Jenis penghasilan"
+    },
+    {
+      "no": 35,
+      "slug": "kegiatan-usaha-dalam-konteks-pelaporan-spt-tahunan-pph-op",
+      "topic": "Jenis penghasilan"
+    },
+    {
+      "no": 36,
+      "slug": "pekerjaan-bebas-dalam-konteks-pelaporan-spt-tahunan-pph-op",
+      "topic": "Jenis penghasilan"
+    },
+    {
+      "no": 37,
+      "slug": "penghasilan-dari-pekerjaan-bebas",
+      "topic": "Jenis penghasilan"
+    },
+    {
+      "no": 38,
+      "slug": "pemberitahuan-penggunaan-nppn",
+      "topic": "Jenis penghasilan"
+    },
+    {
+      "no": 39,
+      "slug": "bukti-pembayaran-zakat-atau-sumbangan-keagamaan-yang-bersifat-wajib",
+      "topic": "Dokumen dan data pendukung"
+    },
+    {
+      "no": 40,
+      "slug": "data-unit-keluarga",
+      "topic": "Dokumen dan data pendukung"
+    },
+    {
+      "no": 41,
+      "slug": "lapor-spt-terkendala",
+      "topic": "Kendala prosedural"
+    }
+  ]
+}

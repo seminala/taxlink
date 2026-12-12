@@ -1,0 +1,330 @@
+[
+  {
+    "no": 1,
+    "doc_id": "pertama-kali-akses-coretaxdjp",
+    "chars": 1070,
+    "images_skipped": 0,
+    "videos_skipped": 0,
+    "problems": []
+  },
+  {
+    "no": 2,
+    "doc_id": "apa-itu-aktivasi-akun",
+    "chars": 1028,
+    "images_skipped": 0,
+    "videos_skipped": 0,
+    "problems": []
+  },
+  {
+    "no": 3,
+    "doc_id": "akses-coretax-bagi-user-djp-online",
+    "chars": 928,
+    "images_skipped": 1,
+    "videos_skipped": 0,
+    "problems": []
+  },
+  {
+    "no": 4,
+    "doc_id": "akses-coretax-bagi-bukan-user-djp-online",
+    "chars": 1532,
+    "images_skipped": 3,
+    "videos_skipped": 0,
+    "problems": []
+  },
+  {
+    "no": 5,
+    "doc_id": "aktivasi-akun-lupa-email-nomor-telepon",
+    "chars": 944,
+    "images_skipped": 1,
+    "videos_skipped": 0,
+    "problems": []
+  },
+  {
+    "no": 6,
+    "doc_id": "atur-ulang-kata-sandi",
+    "chars": 1088,
+    "images_skipped": 1,
+    "videos_skipped": 0,
+    "problems": []
+  },
+  {
+    "no": 7,
+    "doc_id": "risiko-tidak-aktivasi-akun-coretax-djp",
+    "chars": 1324,
+    "images_skipped": 0,
+    "videos_skipped": 0,
+    "problems": []
+  },
+  {
+    "no": 8,
+    "doc_id": "status-djp-online",
+    "chars": 1388,
+    "images_skipped": 0,
+    "videos_skipped": 0,
+    "problems": []
+  },
+  {
+    "no": 9,
+    "doc_id": "apa-itu-kode-otorisasi",
+    "chars": 721,
+    "images_skipped": 0,
+    "videos_skipped": 0,
+    "problems": []
+  },
+  {
+    "no": 10,
+    "doc_id": "bagaimana-mendapat-kode-otorisasi",
+    "chars": 1168,
+    "images_skipped": 1,
+    "videos_skipped": 0,
+    "problems": []
+  },
+  {
+    "no": 11,
+    "doc_id": "spt-tahunan-bagian-tahun-pajak",
+    "chars": 3424,
+    "images_skipped": 0,
+    "videos_skipped": 0,
+    "problems": []
+  },
+  {
+    "no": 12,
+    "doc_id": "lapor-spt-tahunan-orang-pribadi",
+    "chars": 2025,
+    "images_skipped": 0,
+    "videos_skipped": 3,
+    "problems": []
+  },
+  {
+    "no": 13,
+    "doc_id": "tombol-posting-pada-spt-tahunan",
+    "chars": 1102,
+    "images_skipped": 0,
+    "videos_skipped": 0,
+    "problems": []
+  },
+  {
+    "no": 14,
+    "doc_id": "hapus-konsep-spt-tahunan-dan-posting-ulang",
+    "chars": 684,
+    "images_skipped": 0,
+    "videos_skipped": 0,
+    "problems": []
+  },
+  {
+    "no": 15,
+    "doc_id": "edit-spt-menunggu-pembayaran",
+    "chars": 1391,
+    "images_skipped": 1,
+    "videos_skipped": 0,
+    "problems": []
+  },
+  {
+    "no": 16,
+    "doc_id": "coretax-form-untuk-lapor-spt-tahunan-pph",
+    "chars": 3184,
+    "images_skipped": 0,
+    "videos_skipped": 0,
+    "problems": []
+  },
+  {
+    "no": 17,
+    "doc_id": "spt-berstatus-nihil",
+    "chars": 1644,
+    "images_skipped": 1,
+    "videos_skipped": 0,
+    "problems": []
+  },
+  {
+    "no": 18,
+    "doc_id": "notifikasi-tidak-wajib-menyampaikan-spt-tahunan",
+    "chars": 1506,
+    "images_skipped": 0,
+    "videos_skipped": 0,
+    "problems": []
+  },
+  {
+    "no": 19,
+    "doc_id": "bukti-penerimaan-elektronik-bpe-spt-tahunan",
+    "chars": 649,
+    "images_skipped": 0,
+    "videos_skipped": 0,
+    "problems": []
+  },
+  {
+    "no": 20,
+    "doc_id": "apa-itu-bukti-potong",
+    "chars": 449,
+    "images_skipped": 0,
+    "videos_skipped": 0,
+    "problems": []
+  },
+  {
+    "no": 21,
+    "doc_id": "bagaimana-bukti-potong-dikirimkan",
+    "chars": 370,
+    "images_skipped": 0,
+    "videos_skipped": 0,
+    "problems": []
+  },
+  {
+    "no": 22,
+    "doc_id": "manfaat-coretax-bagi-penerima-penghasilan",
+    "chars": 433,
+    "images_skipped": 0,
+    "videos_skipped": 0,
+    "problems": []
+  },
+  {
+    "no": 23,
+    "doc_id": "unduh-bukti-potong",
+    "chars": 998,
+    "images_skipped": 0,
+    "videos_skipped": 0,
+    "problems": []
+  },
+  {
+    "no": 24,
+    "doc_id": "bupot-pegawai-yang-pindah-tempat-kerja",
+    "chars": 863,
+    "images_skipped": 0,
+    "videos_skipped": 0,
+    "problems": []
+  },
+  {
+    "no": 25,
+    "doc_id": "cara-membayar-spt-kurang-bayar",
+    "chars": 1465,
+    "images_skipped": 0,
+    "videos_skipped": 0,
+    "problems": []
+  },
+  {
+    "no": 26,
+    "doc_id": "satu-spt-dua-kode-billing",
+    "chars": 334,
+    "images_skipped": 0,
+    "videos_skipped": 0,
+    "problems": []
+  },
+  {
+    "no": 27,
+    "doc_id": "bayar-kode-billing",
+    "chars": 800,
+    "images_skipped": 3,
+    "videos_skipped": 0,
+    "problems": []
+  },
+  {
+    "no": 28,
+    "doc_id": "masa-aktif-kode-billing",
+    "chars": 744,
+    "images_skipped": 0,
+    "videos_skipped": 0,
+    "problems": []
+  },
+  {
+    "no": 29,
+    "doc_id": "apa-itu-deposit",
+    "chars": 1774,
+    "images_skipped": 0,
+    "videos_skipped": 0,
+    "problems": []
+  },
+  {
+    "no": 30,
+    "doc_id": "bayar-tagihan-dan-spt-dengan-deposit",
+    "chars": 926,
+    "images_skipped": 0,
+    "videos_skipped": 0,
+    "problems": []
+  },
+  {
+    "no": 31,
+    "doc_id": "batas-waktu-pelaporan-pembayaran",
+    "chars": 697,
+    "images_skipped": 0,
+    "videos_skipped": 0,
+    "problems": []
+  },
+  {
+    "no": 32,
+    "doc_id": "tanggal-pelaporan-spt",
+    "chars": 739,
+    "images_skipped": 0,
+    "videos_skipped": 0,
+    "problems": []
+  },
+  {
+    "no": 33,
+    "doc_id": "penghasilan-dalam-pelaporan-spt-tahunan-pph",
+    "chars": 2972,
+    "images_skipped": 0,
+    "videos_skipped": 0,
+    "problems": []
+  },
+  {
+    "no": 34,
+    "doc_id": "penghasilan-bukan-objek-pajak",
+    "chars": 1544,
+    "images_skipped": 2,
+    "videos_skipped": 0,
+    "problems": []
+  },
+  {
+    "no": 35,
+    "doc_id": "kegiatan-usaha-dalam-konteks-pelaporan-spt-tahunan-pph-op",
+    "chars": 2050,
+    "images_skipped": 0,
+    "videos_skipped": 0,
+    "problems": []
+  },
+  {
+    "no": 36,
+    "doc_id": "pekerjaan-bebas-dalam-konteks-pelaporan-spt-tahunan-pph-op",
+    "chars": 2317,
+    "images_skipped": 0,
+    "videos_skipped": 0,
+    "problems": []
+  },
+  {
+    "no": 37,
+    "doc_id": "penghasilan-dari-pekerjaan-bebas",
+    "chars": 3468,
+    "images_skipped": 1,
+    "videos_skipped": 0,
+    "problems": []
+  },
+  {
+    "no": 38,
+    "doc_id": "pemberitahuan-penggunaan-nppn",
+    "chars": 1487,
+    "images_skipped": 0,
+    "videos_skipped": 0,
+    "problems": []
+  },
+  {
+    "no": 39,
+    "doc_id": "bukti-pembayaran-zakat-atau-sumbangan-keagamaan-yang-bersifat-wajib",
+    "chars": 3285,
+    "images_skipped": 0,
+    "videos_skipped": 0,
+    "problems": []
+  },
+  {
+    "no": 40,
+    "doc_id": "data-unit-keluarga",
+    "chars": 2755,
+    "images_skipped": 0,
+    "videos_skipped": 0,
+    "problems": []
+  },
+  {
+    "no": 41,
+    "doc_id": "lapor-spt-terkendala",
+    "chars": 634,
+    "images_skipped": 0,
+    "videos_skipped": 0,
+    "problems": []
+  }
+]
